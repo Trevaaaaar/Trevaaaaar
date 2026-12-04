@@ -16,7 +16,7 @@ Isolated single-phase power quality monitor built on a dsPIC33CK. I wrote the sy
 - **Debugging:** resolved CT-clamp sensor-resolution mismatches and crystal-oscillator noise coupling using oscilloscope testing
 - **Tools:** KiCad, MPLAB X, JLCPCB, oscilloscope
 
-[View repo](https://github.com/USERNAME/REPO-NAME)
+[Project docs](https://sable-macrame-1f7.notion.site/Power-Quality-Monitor-PCB-dsPIC33CK-Summer-2026-Project-366e40c695a18097bd14d3b15c753510)
 
 ### Embedded Digital Synthesizer
 Portable real-time audio synthesizer on a PIC18F46K22, co-designed with a partner.
@@ -25,7 +25,7 @@ Portable real-time audio synthesizer on a PIC18F46K22, co-designed with a partne
 - ADSR envelope and tremolo driven by timer interrupts, with audio-critical code separated from UI and LCD logic
 - SPI output to an MCP4822 DAC, ADC controls, EEPROM preset storage, 16x2 LCD menu
 
-[View repo](https://github.com/USERNAME/REPO-NAME)
+[View repo]((https://github.com/Trevaaaaar/Embedded-Digital-Synthesizer-on-PIC18F46K22))
 
 ### LVAD Driveline Anchor and Monitor (In Progress)
 Non-adhesive, wearable LVAD driveline anchor with moisture, temperature, and tug/twist sensing and phone alerts, developed with the Cal Poly Pomona Biomedical Design Club. I lead the 7-member electrical subteam.
@@ -34,7 +34,7 @@ Non-adhesive, wearable LVAD driveline anchor with moisture, temperature, and tug
 - Trade studies: moisture sensing approach, nRF52840 Sense vs. ESP32-C3
 - Re-scoped to a non-diagnostic monitoring device to keep an undergraduate proof of concept feasible
 
-[Project docs](https://github.com/USERNAME/REPO-NAME) | Status: requirements and component selection
+[Project docs](https://lead-circle-5c1.notion.site/TEAM-DASHBOARD-41380665bb3f80fbb2dfd9c4453a2c3a) | Status: requirements and component selection
 
 ---
 
