@@ -25,7 +25,7 @@ Portable real-time audio synthesizer on a PIC18F46K22, co-designed with a partne
 - ADSR envelope and tremolo driven by timer interrupts, with audio-critical code separated from UI and LCD logic
 - SPI output to an MCP4822 DAC, ADC controls, EEPROM preset storage, 16x2 LCD menu
 
-[View repo]((https://github.com/Trevaaaaar/Embedded-Digital-Synthesizer-on-PIC18F46K22))
+[View repo](https://github.com/Trevaaaaar/Embedded-Digital-Synthesizer-on-PIC18F46K22)
 
 ### LVAD Driveline Anchor and Monitor (In Progress)
 Non-adhesive, wearable LVAD driveline anchor with moisture, temperature, and tug/twist sensing and phone alerts, developed with the Cal Poly Pomona Biomedical Design Club. I lead the 7-member electrical subteam.
