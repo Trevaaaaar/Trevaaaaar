@@ -16,7 +16,7 @@ Isolated single-phase power quality monitor built on a dsPIC33CK. I wrote the sy
 - **Debugging:** resolved CT-clamp sensor-resolution mismatches and crystal-oscillator noise coupling using oscilloscope testing
 - **Tools:** KiCad, MPLAB X, JLCPCB, oscilloscope
 
-[Project docs]((https://github.com/Trevaaaaar/Power-Quality-Monitor-PCB/tree/main))
+[View repo](https://github.com/Trevaaaaar/Power-Quality-Monitor-PCB/tree/main)
 
 ### Embedded Digital Synthesizer
 Portable real-time audio synthesizer on a PIC18F46K22, co-designed with a partner.
